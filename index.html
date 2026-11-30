@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#163c2b">
+  <meta name="description" content="Agrovía: catálogo digital de información agrícola sobre frutales, plantas aromáticas y hortalizas.">
+  <title>Agrovía — La agricultura conectada al conocimiento</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="crops.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#inicio" aria-label="Agrovía, inicio">
+      <img src="logo-referencia.jpeg" alt="Logotipo de Agrovía">
+      <span><strong>Agrovía</strong><small>Conocimiento que cultiva</small></span>
+    </a>
+    <button class="menu-toggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
+    <nav class="nav-links" aria-label="Navegación principal">
+      <a href="#inicio">Inicio</a>
+      <a href="#catalogo">Cultivos</a>
+      <a href="#sobre">Acerca de</a>
+    </nav>
+    <a class="nav-cta" href="#catalogo">Explorar catálogo <span>↗</span></a>
+  </header>
+
+  <main id="main-content">
+    <section class="hero" id="inicio">
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="eyebrow-dot"></span> GUÍA DIGITAL DE CULTIVOS</div>
+          <h1>La tierra nos enseña.<br><em>El conocimiento</em><br>nos hace crecer.</h1>
+          <p>Una guía práctica para conocer los cultivos, comprender sus necesidades y acompañar cada etapa de su crecimiento.</p>
+          <a class="button button-light" href="#catalogo">Descubrir los cultivos <span>↓</span></a>
+          <div class="hero-note"><span class="note-line"></span> Información clara para cultivar con propósito</div>
+        </div>
+        <div class="hero-art" aria-label="Logotipo de Agrovía y formas de hojas">
+          <div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div>
+          <div class="sun-disc"></div>
+          <div class="leaf leaf-left">❧</div><div class="leaf leaf-right">❧</div>
+          <div class="hero-logo"><img src="logo-referencia.jpeg" alt=""></div>
+          <div class="art-caption"><span>AGROVÍA</span><small>CRECER CON SABER</small></div>
+          <span class="floating-seed seed-one">✳</span><span class="floating-seed seed-two">✳</span>
+        </div>
+      </div>
+      <div class="hero-bottom"><span>FRUTALES</span><i></i><span>AROMÁTICAS</span><i></i><span>HORTALIZAS</span><span class="hero-bottom-right">01 — 08</span></div>
+    </section>
+
+    <section class="intro section-wrap" id="sobre">
+      <div class="intro-mark">✳</div>
+      <div class="intro-text">
+        <div class="eyebrow eyebrow-dark">SABER PARA CULTIVAR</div>
+        <h2>El campo tiene mucho que enseñar.</h2>
+        <p>Agrovía es un espacio digital dedicado a la consulta y difusión de información agrícola. Su propósito es facilitar el acceso al conocimiento sobre diferentes cultivos, ofreciendo información organizada acerca de sus características, condiciones de desarrollo, manejo y aprovechamiento.</p>
+      </div>
+      <div class="intro-stat"><strong>08</strong><span>cultivos<br>para explorar</span></div>
+    </section>
+
+    <section class="catalog section-wrap" id="catalogo">
+      <div class="section-heading">
+        <div><div class="eyebrow eyebrow-dark">EL CATÁLOGO</div><h2>Conoce cada cultivo</h2><p>Encuentra una planta y consulta su ficha completa.</p></div>
+        <div class="catalog-count"><span id="crop-count">08</span><small>FICHAS DISPONIBLES</small></div>
+      </div>
+      <div class="search-row">
+        <label class="search-box"><span aria-hidden="true">⌕</span><input id="search" aria-label="Buscar cultivos" type="search" placeholder="Buscar por cultivo o nombre científico…" autocomplete="off"><kbd>⌘ K</kbd></label>
+        <div class="filters" role="group" aria-label="Filtrar por tipo">
+          <button class="filter active" data-filter="todos">Todos <span>08</span></button>
+          <button class="filter" data-filter="frutal">Frutales</button>
+          <button class="filter" data-filter="aromatica">Aromáticas</button>
+          <button class="filter" data-filter="hortaliza">Hortalizas</button>
+        </div>
+      </div>
+      <div class="crop-grid" id="crop-grid"></div>
+      <p class="no-results" id="no-results" hidden>No encontramos cultivos con ese nombre. Prueba con otra búsqueda.</p>
+    </section>
+
+    <section class="closing-band">
+      <div class="closing-leaf">✳</div><p>Sembrar conocimiento<br><em>también da frutos.</em></p><a href="#catalogo">Volver al catálogo <span>↗</span></a>
+    </section>
+  </main>
+
+  <main id="detail-view" hidden></main>
+  <footer class="site-footer"><a class="footer-brand" href="#inicio">Agrovía<span>®</span></a><span>La agricultura conectada al conocimiento.</span><a href="#inicio">Volver arriba ↑</a></footer>
+</body>
+</html>
+
